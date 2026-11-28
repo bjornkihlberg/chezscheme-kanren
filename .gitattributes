@@ -1,0 +1,7 @@
+README.md      export-ignore
+LICENSE        export-ignore
+shell.nix      export-ignore
+project.ss     export-ignore
+.gitattributes export-ignore
+.gitignore     export-ignore
+.vscode        export-ignore

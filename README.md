@@ -1,2 +1,3 @@
 # chezscheme-kanren
-Relational programming in Chez Scheme
+
+Relational programming library for Chez Scheme
